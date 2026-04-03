@@ -29,8 +29,8 @@
 
 ```bash
 # Клонируйте репозиторий
-git clone https://github.com/Trappa718/qr-generator.git
-cd qr-generator
+git clone https://github.com/Trappa718/Generate_QR.git
+cd Generate_QR
 
 # Установите зависимости
 pip install -r requirements.txt
